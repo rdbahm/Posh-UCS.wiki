@@ -1,6 +1,6 @@
 [Home](Home)
 
-[Encryption Support](Encryption Support)
+[[Encryption Support|Encryption Support]]
 
 **Firmware Support**
 - [4.1.4.7430](4.1.4.7430)
