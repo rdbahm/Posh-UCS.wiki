@@ -6,6 +6,10 @@ Notes go here.
 Details support limitations in this version.
 - Bulleted list of limits
 
+## Web ##
+Details support limitations in this version.
+- Bulleted list of limits
+
 ## Polling ##
 Details support limitations in this version.
 - Bulleted list of limits
