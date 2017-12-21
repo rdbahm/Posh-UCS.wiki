@@ -1,0 +1,19 @@
+## REST API ##
+Details support limitations in this version.
+- Bulleted list of limits
+
+## Polling ##
+Details support limitations in this version.
+- Bulleted list of limits
+
+## Push ##
+Details support limitations in this version.
+- Bulleted list of limits
+
+## Provisioning ##
+Details support limitations in this version.
+- Bulleted list of limits
+
+## SIP ##
+Details support limitations in this version.
+- Bulleted list of limits
